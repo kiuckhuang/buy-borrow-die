@@ -3,3 +3,10 @@ _site/
 .jekyll-cache/
 .sass-cache/
 *.log
+
+# Local handover / agent notes (not for public repo)
+.handover/
+HANDOVER.md
+
+# Optional local build pipeline (if rebuilding inside this repo)
+_src/
